@@ -1,0 +1,4 @@
+interface:
+  display_name: "剪映分轨剪辑"
+  short_description: "拆解对标视频，确认实拍和道具，按步骤剪出能继续修改的剪映草稿"
+  default_prompt: "请用 $jianying-edit 按步骤剪辑这条视频，先检查素材和已有决定，再处理未确认的选项并保留可编辑分轨。"
